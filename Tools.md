@@ -1,5 +1,3 @@
-# Tools that make sense
-
 This page will explain how you can use the additional tools we provide to help you with 
 your project. 
 
